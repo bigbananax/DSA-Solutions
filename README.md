@@ -186,6 +186,7 @@ LeetCode and Codeforces solutions in C++
 | ------- |
 | [0012-integer-to-roman](https://github.com/bigbananax/DSA-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/bigbananax/DSA-Solutions/tree/master/0013-roman-to-integer) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/bigbananax/DSA-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/bigbananax/DSA-Solutions/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/bigbananax/DSA-Solutions/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/bigbananax/DSA-Solutions/tree/master/0079-word-search) |
@@ -283,6 +284,7 @@ LeetCode and Codeforces solutions in C++
 | ------- |
 | [0012-integer-to-roman](https://github.com/bigbananax/DSA-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/bigbananax/DSA-Solutions/tree/master/0013-roman-to-integer) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/bigbananax/DSA-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0041-first-missing-positive](https://github.com/bigbananax/DSA-Solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/bigbananax/DSA-Solutions/tree/master/0049-group-anagrams) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/bigbananax/DSA-Solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -698,6 +700,7 @@ LeetCode and Codeforces solutions in C++
 ## Sliding Window
 |  |
 | ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/bigbananax/DSA-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0239-sliding-window-maximum](https://github.com/bigbananax/DSA-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/bigbananax/DSA-Solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [1052-grumpy-bookstore-owner](https://github.com/bigbananax/DSA-Solutions/tree/master/1052-grumpy-bookstore-owner) |
