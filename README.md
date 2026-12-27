@@ -183,6 +183,7 @@ LeetCode and Codeforces solutions in C++
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/bigbananax/DSA-Solutions/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3838-weighted-word-mapping](https://github.com/bigbananax/DSA-Solutions/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/bigbananax/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/bigbananax/DSA-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -243,6 +244,7 @@ LeetCode and Codeforces solutions in C++
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/bigbananax/DSA-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/bigbananax/DSA-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bigbananax/DSA-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/bigbananax/DSA-Solutions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/bigbananax/DSA-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/bigbananax/DSA-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Design
@@ -411,6 +413,7 @@ LeetCode and Codeforces solutions in C++
 | [3875-construct-uniform-parity-array-i](https://github.com/bigbananax/DSA-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/bigbananax/DSA-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/bigbananax/DSA-Solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/bigbananax/DSA-Solutions/tree/master/3894-traffic-signal-color) |
 ## Breadth-First Search
 |  |
 | ------- |
