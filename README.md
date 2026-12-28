@@ -187,6 +187,7 @@ LeetCode and Codeforces solutions in C++
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/bigbananax/DSA-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/bigbananax/DSA-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/bigbananax/DSA-Solutions/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/bigbananax/DSA-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
@@ -501,6 +502,7 @@ LeetCode and Codeforces solutions in C++
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/bigbananax/DSA-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0016-3sum-closest](https://github.com/bigbananax/DSA-Solutions/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/bigbananax/DSA-Solutions/tree/master/0061-rotate-list) |
 | [0283-move-zeroes](https://github.com/bigbananax/DSA-Solutions/tree/master/0283-move-zeroes) |
@@ -531,6 +533,7 @@ LeetCode and Codeforces solutions in C++
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/bigbananax/DSA-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0064-minimum-path-sum](https://github.com/bigbananax/DSA-Solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/bigbananax/DSA-Solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bigbananax/DSA-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -929,4 +932,8 @@ LeetCode and Codeforces solutions in C++
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/bigbananax/DSA-Solutions/tree/master/0319-bulb-switcher) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/bigbananax/DSA-Solutions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
