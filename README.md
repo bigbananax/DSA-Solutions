@@ -442,6 +442,7 @@ LeetCode and Codeforces solutions in C++
 | [1254-number-of-closed-islands](https://github.com/bigbananax/DSA-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1306-jump-game-iii](https://github.com/bigbananax/DSA-Solutions/tree/master/1306-jump-game-iii) |
 | [1345-jump-game-iv](https://github.com/bigbananax/DSA-Solutions/tree/master/1345-jump-game-iv) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/bigbananax/DSA-Solutions/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/bigbananax/DSA-Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/bigbananax/DSA-Solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/bigbananax/DSA-Solutions/tree/master/3310-remove-methods-from-project) |
@@ -480,6 +481,7 @@ LeetCode and Codeforces solutions in C++
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/bigbananax/DSA-Solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1254-number-of-closed-islands](https://github.com/bigbananax/DSA-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1306-jump-game-iii](https://github.com/bigbananax/DSA-Solutions/tree/master/1306-jump-game-iii) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/bigbananax/DSA-Solutions/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/bigbananax/DSA-Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/bigbananax/DSA-Solutions/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [2097-valid-arrangement-of-pairs](https://github.com/bigbananax/DSA-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -829,6 +831,7 @@ LeetCode and Codeforces solutions in C++
 | [0606-construct-string-from-binary-tree](https://github.com/bigbananax/DSA-Solutions/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/bigbananax/DSA-Solutions/tree/master/0617-merge-two-binary-trees) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/bigbananax/DSA-Solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/bigbananax/DSA-Solutions/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/bigbananax/DSA-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/bigbananax/DSA-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/bigbananax/DSA-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
