@@ -498,6 +498,7 @@ LeetCode and Codeforces solutions in C++
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/bigbananax/DSA-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bigbananax/DSA-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/bigbananax/DSA-Solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/bigbananax/DSA-Solutions/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/bigbananax/DSA-Solutions/tree/master/0778-swim-in-rising-water) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/bigbananax/DSA-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bigbananax/DSA-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -955,4 +956,8 @@ LeetCode and Codeforces solutions in C++
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bigbananax/DSA-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bigbananax/DSA-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
