@@ -196,6 +196,7 @@ LeetCode and Codeforces solutions in C++
 | [0049-group-anagrams](https://github.com/bigbananax/DSA-Solutions/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/bigbananax/DSA-Solutions/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/bigbananax/DSA-Solutions/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/bigbananax/DSA-Solutions/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/bigbananax/DSA-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0179-largest-number](https://github.com/bigbananax/DSA-Solutions/tree/master/0179-largest-number) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/bigbananax/DSA-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -550,6 +551,7 @@ LeetCode and Codeforces solutions in C++
 | [0005-longest-palindromic-substring](https://github.com/bigbananax/DSA-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0064-minimum-path-sum](https://github.com/bigbananax/DSA-Solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/bigbananax/DSA-Solutions/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/bigbananax/DSA-Solutions/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bigbananax/DSA-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/bigbananax/DSA-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/bigbananax/DSA-Solutions/tree/master/0198-house-robber) |
