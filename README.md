@@ -445,6 +445,7 @@ LeetCode and Codeforces solutions in C++
 | [0617-merge-two-binary-trees](https://github.com/bigbananax/DSA-Solutions/tree/master/0617-merge-two-binary-trees) |
 | [0743-network-delay-time](https://github.com/bigbananax/DSA-Solutions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/bigbananax/DSA-Solutions/tree/master/0778-swim-in-rising-water) |
+| [0841-keys-and-rooms](https://github.com/bigbananax/DSA-Solutions/tree/master/0841-keys-and-rooms) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/bigbananax/DSA-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/bigbananax/DSA-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1306-jump-game-iii](https://github.com/bigbananax/DSA-Solutions/tree/master/1306-jump-game-iii) |
@@ -458,6 +459,7 @@ LeetCode and Codeforces solutions in C++
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/bigbananax/DSA-Solutions/tree/master/0743-network-delay-time) |
+| [0841-keys-and-rooms](https://github.com/bigbananax/DSA-Solutions/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/bigbananax/DSA-Solutions/tree/master/0997-find-the-town-judge) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/bigbananax/DSA-Solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/bigbananax/DSA-Solutions/tree/master/1791-find-center-of-star-graph) |
@@ -487,6 +489,7 @@ LeetCode and Codeforces solutions in C++
 | [0617-merge-two-binary-trees](https://github.com/bigbananax/DSA-Solutions/tree/master/0617-merge-two-binary-trees) |
 | [0743-network-delay-time](https://github.com/bigbananax/DSA-Solutions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/bigbananax/DSA-Solutions/tree/master/0778-swim-in-rising-water) |
+| [0841-keys-and-rooms](https://github.com/bigbananax/DSA-Solutions/tree/master/0841-keys-and-rooms) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/bigbananax/DSA-Solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1254-number-of-closed-islands](https://github.com/bigbananax/DSA-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1306-jump-game-iii](https://github.com/bigbananax/DSA-Solutions/tree/master/1306-jump-game-iii) |
